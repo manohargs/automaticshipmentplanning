@@ -1,0 +1,11 @@
+backend/data/packaging.db
+frontend/.next
+frontend/next-build
+frontend/node_modules
+frontend/next.out.log
+frontend/next.err.log
+__pycache__/
+.agents.zip
+.agents/
+frontend_legacy_source/
+tmp_vristo/
